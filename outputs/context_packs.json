@@ -1,0 +1,1841 @@
+{
+  "What is the current status of the California Power Deal?": {
+    "question": "What is the current status of the California Power Deal?",
+    "retrieved_at": "2026-03-08T11:34:40.753935",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_cpd",
+        "entity_type": "Project",
+        "canonical_name": "California Power Deal",
+        "aliases": [
+          "California Power Deal",
+          "CPD"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-01T09:00:00",
+        "last_seen": "2001-10-07T11:30:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_edd12e53f8",
+        "subject": "CPD \u2013 cancellation decision",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-10-06T09:00:00",
+        "excerpt": "Power Deal. The regulatory environment makes it non-viable. Status: Cancelled. Andy \u2014 begin wind-down of financial arrangements.  Jeff",
+        "char_start": 162,
+        "char_end": 179,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_14518dd2f265",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_36101c3e0a",
+        "subject": "CPD \u2013 California regulatory freeze",
+        "sender": "louise.kitchen@enronenergy.com",
+        "timestamp": "2001-09-23T10:15:00",
+        "excerpt": "are placing the California Power Deal on hold immediately. Status: On Hold. All external commitments paused. Tim and I will reassess i",
+        "char_start": 127,
+        "char_end": 142,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_e5c850f7bc90",
+        "validity": "historical",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_cpd",
+        "object_id": "Cancelled",
+        "valid_from": "2001-10-06T09:00:00",
+        "confidence": 0.95,
+        "claim_id": "clm_14518dd2f265"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_cpd",
+        "object_id": "On Hold",
+        "valid_from": "2001-09-23T10:15:00",
+        "valid_until": "2001-10-06T09:00:00",
+        "superseded_by": "clm_14518dd2f265"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 2 evidence items from 2 source artifact(s). 1 current facts, 1 historical facts. 0 conflict(s) detected."
+  },
+  "What is the current budget for Wind Farm Alpha?": {
+    "question": "What is the current budget for Wind Farm Alpha?",
+    "retrieved_at": "2026-03-08T11:34:40.754291",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_wfa",
+        "entity_type": "Project",
+        "canonical_name": "Wind Farm Alpha",
+        "aliases": [
+          "Wind Farm Alpha",
+          "WFA"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-04T11:00:00",
+        "last_seen": "2001-10-26T10:00:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_6e690e676c",
+        "subject": "WFA \u2013 construction complete, moving to operations",
+        "sender": "sherron.watkins@enronenergy.com",
+        "timestamp": "2001-10-26T10:00:00",
+        "excerpt": "n is complete. Final cost: $93.4M (under the $95M ceiling). Status: Complete / Moving to Operations. Commissioning scheduled for next we",
+        "char_start": 103,
+        "char_end": 119,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_61e64a08294c",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_5a8bd35b4e",
+        "subject": "Wind Farm Alpha \u2013 status update wk1",
+        "sender": "sherron.watkins@enronenergy.com",
+        "timestamp": "2001-09-11T09:00:00",
+        "excerpt": "All,  WFA Status: In Progress (moved from Planning). Site survey complete. Permitting app",
+        "char_start": 10,
+        "char_end": 29,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_03c3702d47e0",
+        "validity": "historical",
+        "confidence": 0.95,
+        "relevance_score": 0.95,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_e23307502d",
+        "subject": "Wind Farm Alpha \u2013 project charter",
+        "sender": "rebecca.mark@enronenergy.com",
+        "timestamp": "2001-09-04T11:00:00",
+        "excerpt": ": Mark Koenig - Target: 200MW capacity in Texas Panhandle - Status: Planning - Budget: $85M - Timeline: 18 months from approval  Please",
+        "char_start": 162,
+        "char_end": 178,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_ace8b43e58eb",
+        "validity": "historical",
+        "confidence": 0.95,
+        "relevance_score": 0.95,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Complete",
+        "valid_from": "2001-10-26T10:00:00",
+        "confidence": 0.95,
+        "claim_id": "clm_61e64a08294c"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "In Progress",
+        "valid_from": "2001-09-11T09:00:00",
+        "valid_until": "2001-10-26T10:00:00",
+        "superseded_by": "clm_61e64a08294c"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Planning",
+        "valid_from": "2001-09-04T11:00:00",
+        "valid_until": "2001-09-11T09:00:00",
+        "superseded_by": "clm_03c3702d47e0"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 3 evidence items from 3 source artifact(s). 1 current facts, 2 historical facts. 0 conflict(s) detected."
+  },
+  "Who owns the Pipeline Expansion project?": {
+    "question": "Who owns the Pipeline Expansion project?",
+    "retrieved_at": "2026-03-08T11:34:40.754426",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_pex",
+        "entity_type": "Project",
+        "canonical_name": "Pipeline Expansion",
+        "aliases": [
+          "Pipeline Expansion",
+          "PEX"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-08T08:30:00",
+        "last_seen": "2001-11-02T09:30:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "nal spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  John L",
+        "char_start": 106,
+        "char_end": 122,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_c213efe09bcb",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integrati",
+        "char_start": 57,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_408e26f16211",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  Joh",
+        "char_start": 67,
+        "char_end": 79,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_087c6de0f668",
+        "validity": "current",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_706ac9447b",
+        "subject": "Re: PEX \u2013 legal cleared, resuming",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-22T11:30:00",
+        "excerpt": "All,  PEX status is back to In Progress. Budget revised to $66M. Andy \u2014 please reinstate financing discussions.  John",
+        "char_start": 59,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_df4a4b6adeee",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_706ac9447b",
+        "subject": "Re: PEX \u2013 legal cleared, resuming",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-22T11:30:00",
+        "excerpt": "All,  PEX status is back to In Progress. Budget revised to $66M. Andy \u2014 please reinstate financing discussions.  John",
+        "char_start": 59,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_624b441b2f1a",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_5a9414045e",
+        "subject": "PEX \u2013 legal cleared, resuming",
+        "sender": "ben.glisan@enronenergy.com",
+        "timestamp": "2001-09-22T09:00:00",
+        "excerpt": "John, Jeff,  FERC has accepted the alternative Nevada route. PEX can resume. Budget impact: +$6M (less than feared), timeline: +8 weeks. Revised budget: $66M.  Ben Glisan General Counsel",
+        "char_start": 93,
+        "char_end": 96,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_10e2b5f60c42",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_5a9414045e",
+        "subject": "PEX \u2013 legal cleared, resuming",
+        "sender": "ben.glisan@enronenergy.com",
+        "timestamp": "2001-09-22T09:00:00",
+        "excerpt": "route. PEX can resume. Budget impact: +$6M (less than feared), timeline: +8 weeks. Revised budget: $66M.  Ben Glisan General Counsel",
+        "char_start": 153,
+        "char_end": 157,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_624b441b2f1a",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a7f32a1598",
+        "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-08T08:30:00",
+        "excerpt": "rdinating with the ops team. Initial budget estimate: $60M. Status: Planning.  John Lavorato",
+        "char_start": 215,
+        "char_end": 231,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_852158c6510a",
+        "validity": "historical",
+        "confidence": 0.95,
+        "relevance_score": 0.95,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_1302f05063",
+        "subject": "PEX \u2013 regulatory blocker",
+        "sender": "tim.belden@enronenergy.com",
+        "timestamp": "2001-09-15T10:00:00",
+        "excerpt": "EX route through Nevada. We may need to redesign the southern segment. This could add 3 months and ~$8M to the budget. Recommend we put PEX on hold pending legal review.  Tim",
+        "char_start": 169,
+        "char_end": 172,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_d5eb172cfce3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a7f32a1598",
+        "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-08T08:30:00",
+        "excerpt": "ding strategy component. Louise Kitchen is coordinating with the ops team. Initial budget estimate: $60M. Status: Planning.  John Lavorato",
+        "char_start": 209,
+        "char_end": 213,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_7d9566cc314e",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Complete",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.95,
+        "claim_id": "clm_c213efe09bcb"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M revised",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.9,
+        "claim_id": "clm_087c6de0f668"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$67.2M",
+        "valid_from": "2001-11-02T09:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_087c6de0f668"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "valid_from": "2001-09-22T11:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_408e26f16211"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$6M",
+        "valid_from": "2001-09-22T09:00:00",
+        "valid_until": "2001-09-22T09:00:00",
+        "superseded_by": "clm_624b441b2f1a"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "valid_from": "2001-09-22T09:00:00",
+        "valid_until": "2001-09-22T11:30:00",
+        "superseded_by": "clm_df4a4b6adeee"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$8M",
+        "valid_from": "2001-09-15T10:00:00",
+        "valid_until": "2001-09-22T09:00:00",
+        "superseded_by": "clm_10e2b5f60c42"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Planning",
+        "valid_from": "2001-09-08T08:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_c213efe09bcb"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$60M",
+        "valid_from": "2001-09-08T08:30:00",
+        "valid_until": "2001-09-15T10:00:00",
+        "superseded_by": "clm_d5eb172cfce3"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 10 evidence items from 5 source artifact(s). 2 current facts, 7 historical facts. 0 conflict(s) detected."
+  },
+  "What was the CPD budget at its peak before cancellation?": {
+    "question": "What was the CPD budget at its peak before cancellation?",
+    "retrieved_at": "2026-03-08T11:34:40.754854",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_cpd",
+        "entity_type": "Project",
+        "canonical_name": "California Power Deal",
+        "aliases": [
+          "California Power Deal",
+          "CPD"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-01T09:00:00",
+        "last_seen": "2001-10-07T11:30:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_c1c4767196",
+        "subject": "Re: CPD budget \u2013 clarification needed",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-09T16:30:00",
+        "excerpt": "Tim,  Current authorized budget for CPD is $150M. The $120M was the initial figure that was revised upward with Jeff's approval on 2001-09-06. Use $",
+        "char_start": 43,
+        "char_end": 48,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_b922979bb12a",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_c1c4767196",
+        "subject": "Re: CPD budget \u2013 clarification needed",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-09T16:30:00",
+        "excerpt": "Tim,  Current authorized budget for CPD is $150M. The $120M was the initial figure that was revised upward with Jeff's approval on 2001-09-06. Use $150M in you",
+        "char_start": 54,
+        "char_end": 59,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_16e48adad334",
+        "validity": "current",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_1e0985245e",
+        "subject": "CPD budget \u2013 clarification needed",
+        "sender": "tim.belden@enronenergy.com",
+        "timestamp": "2001-09-09T14:00:00",
+        "excerpt": "Andy,  I've seen two different numbers for the CPD budget \u2014 $120M and $150M. Which is current? I need the right figure for the trading strategy model.  Tim",
+        "char_start": 60,
+        "char_end": 65,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_c9896bb658bd",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_1e0985245e",
+        "subject": "CPD budget \u2013 clarification needed",
+        "sender": "tim.belden@enronenergy.com",
+        "timestamp": "2001-09-09T14:00:00",
+        "excerpt": "Andy,  I've seen two different numbers for the CPD budget \u2014 $120M and $150M. Which is current? I need the right figure for the trading strategy model.  Tim",
+        "char_start": 70,
+        "char_end": 75,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_c3e4a7e956a3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ea9c79df29",
+        "subject": "Fwd: Re: CPD \u2013 budget concerns",
+        "sender": "ken.lay@enronenergy.com",
+        "timestamp": "2001-09-07T08:00:00",
+        "excerpt": "Please see the forwarded thread. Budget for the California Power Deal has been revised upward from $120M to $150M, authorized by Jeff Skilling.",
+        "char_start": 115,
+        "char_end": 120,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_578e324c5f2e",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ea9c79df29",
+        "subject": "Fwd: Re: CPD \u2013 budget concerns",
+        "sender": "ken.lay@enronenergy.com",
+        "timestamp": "2001-09-07T08:00:00",
+        "excerpt": "ee the forwarded thread. Budget for the California Power Deal has been revised upward from $120M to $150M, authorized by Jeff Skilling.",
+        "char_start": 124,
+        "char_end": 129,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_0d9c96e7e908",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ea9c79df29",
+        "subject": "Fwd: Re: CPD \u2013 budget concerns",
+        "sender": "ken.lay@enronenergy.com",
+        "timestamp": "2001-09-07T08:00:00",
+        "excerpt": "Please see the forwarded thread. Budget for the California Power Deal has been revised upward from $120M to $150M, authorized by Jeff Skilling.",
+        "char_start": 115,
+        "char_end": 120,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_668184458ac9",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ab26fef9c4",
+        "subject": "Re: CPD \u2013 budget concerns",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-06T15:30:00",
+        "excerpt": "Andy,  Approved. Let's go to $150M. Ken \u2014 please note the budget revision for CPD.  Jeff",
+        "char_start": 29,
+        "char_end": 34,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_595f48a72df5",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ab26fef9c4",
+        "subject": "Re: CPD \u2013 budget concerns",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-06T15:30:00",
+        "excerpt": "Andy,  Approved. Let's go to $150M. Ken \u2014 please note the budget revision for CPD.  Jeff",
+        "char_start": 29,
+        "char_end": 34,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_ff993e1f9de3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_86f50f1c8a",
+        "subject": "CPD \u2013 budget concerns",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-06T10:00:00",
+        "excerpt": "Jeff,  The $120M budget for CPD is going to be tight. Early modeling suggests we need $145M to cover regulatory reserves. I",
+        "char_start": 11,
+        "char_end": 23,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_e94c3f909c0e",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "valid_from": "2001-09-09T16:30:00",
+        "confidence": 0.9,
+        "claim_id": "clm_16e48adad334"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "valid_from": "2001-09-09T16:30:00",
+        "valid_until": "2001-09-09T16:30:00",
+        "superseded_by": "clm_16e48adad334"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "valid_from": "2001-09-09T14:00:00",
+        "valid_until": "2001-09-09T14:00:00",
+        "superseded_by": "clm_c3e4a7e956a3"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "valid_from": "2001-09-09T14:00:00",
+        "valid_until": "2001-09-09T16:30:00",
+        "superseded_by": "clm_b922979bb12a"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "valid_from": "2001-09-07T08:00:00",
+        "valid_until": "2001-09-07T08:00:00",
+        "superseded_by": "clm_0d9c96e7e908"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "valid_from": "2001-09-07T08:00:00",
+        "valid_until": "2001-09-09T14:00:00",
+        "superseded_by": "clm_c9896bb658bd"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "valid_from": "2001-09-06T15:30:00",
+        "valid_until": "2001-09-07T08:00:00",
+        "superseded_by": "clm_578e324c5f2e"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M budget",
+        "valid_from": "2001-09-06T10:00:00",
+        "valid_until": "2001-09-06T10:00:00",
+        "superseded_by": "clm_03e843300da8"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$145M",
+        "valid_from": "2001-09-06T10:00:00",
+        "valid_until": "2001-09-06T10:00:00",
+        "superseded_by": "clm_ff993e1f9de3"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "valid_from": "2001-09-06T10:00:00",
+        "valid_until": "2001-09-06T15:30:00",
+        "superseded_by": "clm_595f48a72df5"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "valid_from": "2001-09-01T09:00:00",
+        "valid_until": "2001-09-06T10:00:00",
+        "superseded_by": "clm_e94c3f909c0e"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 10 evidence items from 5 source artifact(s). 1 current facts, 10 historical facts. 0 conflict(s) detected."
+  },
+  "Who does Greg Whalley report to?": {
+    "question": "Who does Greg Whalley report to?",
+    "retrieved_at": "2026-03-08T11:34:40.755163",
+    "matched_entities": [
+      {
+        "canonical_id": "person_011",
+        "entity_type": "Person",
+        "canonical_name": "Greg Whalley",
+        "aliases": [
+          "greg.whalley@enronenergy.com"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": null,
+        "last_seen": null,
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "[From: john.lavorato@enronenergy.com] PEX \u2013 completion report",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_85b0b73f7f02",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.1,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "nal spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  John L",
+        "char_start": 106,
+        "char_end": 122,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_c213efe09bcb",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integrati",
+        "char_start": 57,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_408e26f16211",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  Joh",
+        "char_start": 67,
+        "char_end": 79,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_087c6de0f668",
+        "validity": "current",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_e52a62399b",
+        "subject": "New hire \u2013 Greg Whalley joins as VP Trading",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-13T08:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] New hire \u2013 Greg Whalley joins as VP Trading",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_9e29012d4bd6",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_d74a91b1cf",
+        "subject": "Re: PEX \u2013 regulatory blocker",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-15T14:00:00",
+        "excerpt": "[Sender john.lavorato@enronenergy.com references PEX]",
+        "char_start": 0,
+        "char_end": 3,
+        "claim_type": "WorksOn",
+        "claim_id": "clm_67854943b091",
+        "validity": "current",
+        "confidence": 0.75,
+        "relevance_score": 0.75,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a7f32a1598",
+        "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-08T08:30:00",
+        "excerpt": "[Sender john.lavorato@enronenergy.com references Pipeline Expansion]",
+        "char_start": 0,
+        "char_end": 18,
+        "claim_type": "WorksOn",
+        "claim_id": "clm_67854943b091",
+        "validity": "current",
+        "confidence": 0.75,
+        "relevance_score": 0.75,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_e52a62399b",
+        "valid_from": "2001-09-13T08:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_9e29012d4bd6"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Complete",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.95,
+        "claim_id": "clm_c213efe09bcb"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M revised",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.9,
+        "claim_id": "clm_087c6de0f668"
+      },
+      {
+        "claim_type": "WorksOn",
+        "subject_id": "person_007",
+        "object_id": "proj_pex",
+        "valid_from": "2001-09-08T08:30:00",
+        "confidence": 0.75,
+        "claim_id": "clm_67854943b091"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_007",
+        "object_id": "msg_f2bd515452",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 1.0,
+        "claim_id": "clm_85b0b73f7f02"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$67.2M",
+        "valid_from": "2001-11-02T09:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_087c6de0f668"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 7 evidence items from 4 source artifact(s). 5 current facts, 1 historical facts. 0 conflict(s) detected."
+  },
+  "What decisions did Jeff Skilling make about project budgets?": {
+    "question": "What decisions did Jeff Skilling make about project budgets?",
+    "retrieved_at": "2026-03-08T11:34:40.756072",
+    "matched_entities": [
+      {
+        "canonical_id": "person_001",
+        "entity_type": "Person",
+        "canonical_name": "Jeff Skilling",
+        "aliases": [
+          "jeff.skilling@enronenergy.com",
+          "j.skilling@enronenergy.com"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-01T09:00:00",
+        "last_seen": "2001-10-07T11:30:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_253701810c",
+        "subject": "Re: CPD wind-down \u2013 ownership question",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-10-07T11:30:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] Re: CPD wind-down \u2013 ownership question",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_4a346456b70c",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.1,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_edd12e53f8",
+        "subject": "CPD \u2013 cancellation decision",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-10-06T09:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] CPD \u2013 cancellation decision",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_9961e7ee3a3e",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.1,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_cdb1eda7c1",
+        "subject": "WFA ownership transfer \u2013 Mark to Lavorato",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-10-02T08:30:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] WFA ownership transfer \u2013 Mark to Lavorato",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_5a19c212adb2",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.1,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_671e4f9b1b",
+        "subject": "Re: WFA \u2013 budget overrun risk",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-27T10:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] Re: WFA \u2013 budget overrun risk",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_64391314d4aa",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.1,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_58f0c64fc9",
+        "subject": "Q3 review \u2013 trading desk",
+        "sender": "j.skilling@enronenergy.com",
+        "timestamp": "2001-09-19T13:00:00",
+        "excerpt": "[From: j.skilling@enronenergy.com] Q3 review \u2013 trading desk",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_14a6924d6cd7",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_e52a62399b",
+        "subject": "New hire \u2013 Greg Whalley joins as VP Trading",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-13T08:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] New hire \u2013 Greg Whalley joins as VP Trading",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_9e29012d4bd6",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_cdf85942e1",
+        "subject": "Re: Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-08T11:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] Re: Pipeline Expansion Project \u2013 PEX kickoff",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_9fe88b6cc559",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_ab26fef9c4",
+        "subject": "Re: CPD \u2013 budget concerns",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-06T15:30:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] Re: CPD \u2013 budget concerns",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_25b10f63d60e",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_fbad60e4bc",
+        "subject": "Re: Wind Farm Alpha \u2013 project charter",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-05T09:15:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] Re: Wind Farm Alpha \u2013 project charter",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_297d464014e9",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_2de7cbf426",
+        "subject": "California Power Deal \u2013 kickoff",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-01T09:00:00",
+        "excerpt": "[From: jeff.skilling@enronenergy.com] California Power Deal \u2013 kickoff",
+        "char_start": 0,
+        "char_end": 80,
+        "claim_type": "ParticipatedIn",
+        "claim_id": "clm_4e7d49bc6f46",
+        "validity": "current",
+        "confidence": 1.0,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_253701810c",
+        "valid_from": "2001-10-07T11:30:00",
+        "confidence": 1.0,
+        "claim_id": "clm_4a346456b70c"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_edd12e53f8",
+        "valid_from": "2001-10-06T09:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_9961e7ee3a3e"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_cdb1eda7c1",
+        "valid_from": "2001-10-02T08:30:00",
+        "confidence": 1.0,
+        "claim_id": "clm_5a19c212adb2"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_671e4f9b1b",
+        "valid_from": "2001-09-27T10:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_64391314d4aa"
+      },
+      {
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_wfa",
+        "valid_from": "2001-09-27T10:00:00",
+        "confidence": 0.75,
+        "claim_id": "clm_ef29f07f585c"
+      },
+      {
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Budget increase approved: WFA budget is now $95M. Andy \u2014 please update the capital plan accordingly.  Jeff",
+        "valid_from": "2001-09-27T10:00:00",
+        "confidence": 0.82,
+        "claim_id": "clm_6a9697a85326"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_58f0c64fc9",
+        "valid_from": "2001-09-19T13:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_14a6924d6cd7"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_e52a62399b",
+        "valid_from": "2001-09-13T08:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_9e29012d4bd6"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_cdf85942e1",
+        "valid_from": "2001-09-08T11:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_9fe88b6cc559"
+      },
+      {
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_pex",
+        "valid_from": "2001-09-08T11:00:00",
+        "confidence": 0.75,
+        "claim_id": "clm_688a3e53d509"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_ab26fef9c4",
+        "valid_from": "2001-09-06T15:30:00",
+        "confidence": 1.0,
+        "claim_id": "clm_25b10f63d60e"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_fbad60e4bc",
+        "valid_from": "2001-09-05T09:15:00",
+        "confidence": 1.0,
+        "claim_id": "clm_297d464014e9"
+      },
+      {
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Charter approved. One change: move Mark Koenig to advisory role and bring in Sherron Watkins as lead engineer \u2014 she's go",
+        "valid_from": "2001-09-05T09:15:00",
+        "confidence": 0.82,
+        "claim_id": "clm_33cbe92e90a0"
+      },
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_2de7cbf426",
+        "valid_from": "2001-09-01T09:00:00",
+        "confidence": 1.0,
+        "claim_id": "clm_4e7d49bc6f46"
+      },
+      {
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_cpd",
+        "valid_from": "2001-09-01T09:00:00",
+        "confidence": 0.75,
+        "claim_id": "clm_2ab194d258da"
+      },
+      {
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Budget approved at $120M.  Jeff",
+        "valid_from": "2001-09-01T09:00:00",
+        "confidence": 0.82,
+        "claim_id": "clm_94b6113b4825"
+      }
+    ],
+    "historical_facts": [],
+    "conflicts": [
+      {
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "conflicting_values": [
+          "msg_edd12e53f8",
+          "msg_cdf85942e1",
+          "msg_ab26fef9c4",
+          "msg_cdb1eda7c1",
+          "msg_671e4f9b1b",
+          "msg_fbad60e4bc",
+          "msg_2de7cbf426",
+          "msg_e52a62399b",
+          "msg_253701810c",
+          "msg_58f0c64fc9"
+        ],
+        "claims": [
+          "clm_4a346456b70c",
+          "clm_9961e7ee3a3e",
+          "clm_5a19c212adb2",
+          "clm_64391314d4aa",
+          "clm_14a6924d6cd7",
+          "clm_9e29012d4bd6",
+          "clm_9fe88b6cc559",
+          "clm_25b10f63d60e",
+          "clm_297d464014e9",
+          "clm_4e7d49bc6f46"
+        ]
+      },
+      {
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "conflicting_values": [
+          "proj_cpd",
+          "proj_pex",
+          "proj_wfa"
+        ],
+        "claims": [
+          "clm_ef29f07f585c",
+          "clm_688a3e53d509",
+          "clm_2ab194d258da"
+        ]
+      },
+      {
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "conflicting_values": [
+          "Charter approved. One change: move Mark Koenig to advisory role and bring in Sherron Watkins as lead engineer \u2014 she's go",
+          "Budget approved at $120M.  Jeff",
+          "Budget increase approved: WFA budget is now $95M. Andy \u2014 please update the capital plan accordingly.  Jeff"
+        ],
+        "claims": [
+          "clm_6a9697a85326",
+          "clm_33cbe92e90a0",
+          "clm_94b6113b4825"
+        ]
+      }
+    ],
+    "grounding_summary": "Retrieved 10 evidence items from 10 source artifact(s). 16 current facts, 0 historical facts. 3 conflict(s) detected."
+  },
+  "What happened to the PEX project during the regulatory hold?": {
+    "question": "What happened to the PEX project during the regulatory hold?",
+    "retrieved_at": "2026-03-08T11:34:40.756570",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_pex",
+        "entity_type": "Project",
+        "canonical_name": "Pipeline Expansion",
+        "aliases": [
+          "Pipeline Expansion",
+          "PEX"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-08T08:30:00",
+        "last_seen": "2001-11-02T09:30:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "nal spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  John L",
+        "char_start": 106,
+        "char_end": 122,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_c213efe09bcb",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integrati",
+        "char_start": 57,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_408e26f16211",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_f2bd515452",
+        "subject": "PEX \u2013 completion report",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-11-02T09:30:00",
+        "excerpt": "Jeff, Ken,  Pipeline Expansion is complete. Final spend: $67.2M vs $66M revised budget \u2014 minimal overrun. Status: Complete. Tim Belden's trading strategy integration is live.  Joh",
+        "char_start": 67,
+        "char_end": 79,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_087c6de0f668",
+        "validity": "current",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_706ac9447b",
+        "subject": "Re: PEX \u2013 legal cleared, resuming",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-22T11:30:00",
+        "excerpt": "All,  PEX status is back to In Progress. Budget revised to $66M. Andy \u2014 please reinstate financing discussions.  John",
+        "char_start": 59,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_df4a4b6adeee",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_706ac9447b",
+        "subject": "Re: PEX \u2013 legal cleared, resuming",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-22T11:30:00",
+        "excerpt": "All,  PEX status is back to In Progress. Budget revised to $66M. Andy \u2014 please reinstate financing discussions.  John",
+        "char_start": 59,
+        "char_end": 63,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_624b441b2f1a",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_5a9414045e",
+        "subject": "PEX \u2013 legal cleared, resuming",
+        "sender": "ben.glisan@enronenergy.com",
+        "timestamp": "2001-09-22T09:00:00",
+        "excerpt": "John, Jeff,  FERC has accepted the alternative Nevada route. PEX can resume. Budget impact: +$6M (less than feared), timeline: +8 weeks. Revised budget: $66M.  Ben Glisan General Counsel",
+        "char_start": 93,
+        "char_end": 96,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_10e2b5f60c42",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_5a9414045e",
+        "subject": "PEX \u2013 legal cleared, resuming",
+        "sender": "ben.glisan@enronenergy.com",
+        "timestamp": "2001-09-22T09:00:00",
+        "excerpt": "route. PEX can resume. Budget impact: +$6M (less than feared), timeline: +8 weeks. Revised budget: $66M.  Ben Glisan General Counsel",
+        "char_start": 153,
+        "char_end": 157,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_624b441b2f1a",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a7f32a1598",
+        "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-08T08:30:00",
+        "excerpt": "rdinating with the ops team. Initial budget estimate: $60M. Status: Planning.  John Lavorato",
+        "char_start": 215,
+        "char_end": 231,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_852158c6510a",
+        "validity": "historical",
+        "confidence": 0.95,
+        "relevance_score": 0.95,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_1302f05063",
+        "subject": "PEX \u2013 regulatory blocker",
+        "sender": "tim.belden@enronenergy.com",
+        "timestamp": "2001-09-15T10:00:00",
+        "excerpt": "EX route through Nevada. We may need to redesign the southern segment. This could add 3 months and ~$8M to the budget. Recommend we put PEX on hold pending legal review.  Tim",
+        "char_start": 169,
+        "char_end": 172,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_d5eb172cfce3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a7f32a1598",
+        "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+        "sender": "john.lavorato@enronenergy.com",
+        "timestamp": "2001-09-08T08:30:00",
+        "excerpt": "ding strategy component. Louise Kitchen is coordinating with the ops team. Initial budget estimate: $60M. Status: Planning.  John Lavorato",
+        "char_start": 209,
+        "char_end": 213,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_7d9566cc314e",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 0.9,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Complete",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.95,
+        "claim_id": "clm_c213efe09bcb"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M revised",
+        "valid_from": "2001-11-02T09:30:00",
+        "confidence": 0.9,
+        "claim_id": "clm_087c6de0f668"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$67.2M",
+        "valid_from": "2001-11-02T09:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_087c6de0f668"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "valid_from": "2001-09-22T11:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_408e26f16211"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$6M",
+        "valid_from": "2001-09-22T09:00:00",
+        "valid_until": "2001-09-22T09:00:00",
+        "superseded_by": "clm_624b441b2f1a"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "valid_from": "2001-09-22T09:00:00",
+        "valid_until": "2001-09-22T11:30:00",
+        "superseded_by": "clm_df4a4b6adeee"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$8M",
+        "valid_from": "2001-09-15T10:00:00",
+        "valid_until": "2001-09-22T09:00:00",
+        "superseded_by": "clm_10e2b5f60c42"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Planning",
+        "valid_from": "2001-09-08T08:30:00",
+        "valid_until": "2001-11-02T09:30:00",
+        "superseded_by": "clm_c213efe09bcb"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$60M",
+        "valid_from": "2001-09-08T08:30:00",
+        "valid_until": "2001-09-15T10:00:00",
+        "superseded_by": "clm_d5eb172cfce3"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 10 evidence items from 5 source artifact(s). 2 current facts, 7 historical facts. 0 conflict(s) detected."
+  },
+  "Who are all the people working on Wind Farm Alpha?": {
+    "question": "Who are all the people working on Wind Farm Alpha?",
+    "retrieved_at": "2026-03-08T11:34:40.756843",
+    "matched_entities": [
+      {
+        "canonical_id": "proj_wfa",
+        "entity_type": "Project",
+        "canonical_name": "Wind Farm Alpha",
+        "aliases": [
+          "Wind Farm Alpha",
+          "WFA"
+        ],
+        "attributes": {},
+        "merged_from": [],
+        "first_seen": "2001-09-04T11:00:00",
+        "last_seen": "2001-10-26T10:00:00",
+        "schema_version": "1.2.0",
+        "confidence": 1.0
+      }
+    ],
+    "evidence_items": [
+      {
+        "source_id": "msg_6e690e676c",
+        "subject": "WFA \u2013 construction complete, moving to operations",
+        "sender": "sherron.watkins@enronenergy.com",
+        "timestamp": "2001-10-26T10:00:00",
+        "excerpt": "n is complete. Final cost: $93.4M (under the $95M ceiling). Status: Complete / Moving to Operations. Commissioning scheduled for next we",
+        "char_start": 103,
+        "char_end": 119,
+        "claim_type": "StatusChange",
+        "claim_id": "clm_61e64a08294c",
+        "validity": "current",
+        "confidence": 0.95,
+        "relevance_score": 1.05,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_6e690e676c",
+        "subject": "WFA \u2013 construction complete, moving to operations",
+        "sender": "sherron.watkins@enronenergy.com",
+        "timestamp": "2001-10-26T10:00:00",
+        "excerpt": "Rebecca, Jeff,  Wind Farm Alpha construction is complete. Final cost: $93.4M (under the $95M ceiling). Status: Complete / Moving to Operations. Commissioning scheduled for next",
+        "char_start": 70,
+        "char_end": 76,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_175c5638b700",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_6e690e676c",
+        "subject": "WFA \u2013 construction complete, moving to operations",
+        "sender": "sherron.watkins@enronenergy.com",
+        "timestamp": "2001-10-26T10:00:00",
+        "excerpt": "Rebecca, Jeff,  Wind Farm Alpha construction is complete. Final cost: $93.4M (under the $95M ceiling). Status: Complete / Moving to Operations. Commissioning scheduled for next week.  Sherron Watkins",
+        "char_start": 88,
+        "char_end": 100,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_770cc9483aa3",
+        "validity": "current",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a1a35d0070",
+        "subject": "Capital plan update \u2013 WFA $95M authorized",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-27T16:05:00",
+        "excerpt": "Finance Ops,  Please update the capital plan: Wind Farm Alpha authorized at $95M (previously $85M), per Jeff Skilling approval on 2001-09-27. Andy Fastow, CFO.",
+        "char_start": 76,
+        "char_end": 80,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_6bbe057937ea",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_a1a35d0070",
+        "subject": "Capital plan update \u2013 WFA $95M authorized",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-27T16:05:00",
+        "excerpt": "Finance Ops,  Please update the capital plan: Wind Farm Alpha authorized at $95M (previously $85M), per Jeff Skilling approval on 2001-09-27. Andy Fastow, CFO.",
+        "char_start": 93,
+        "char_end": 97,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_f1cf40cd51de",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_94bf280622",
+        "subject": "WFA budget approved \u2013 $95M",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-27T16:00:00",
+        "excerpt": "Board Finance,  Wind Farm Alpha budget has been revised upward to $95M, approved by Jeff Skilling. Capital plan updated accordingly. Previous budget was $85M.  Andy Fasto",
+        "char_start": 66,
+        "char_end": 70,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_1197296d33f3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_94bf280622",
+        "subject": "WFA budget approved \u2013 $95M",
+        "sender": "andrew.fastow@enronenergy.com",
+        "timestamp": "2001-09-27T16:00:00",
+        "excerpt": "ed upward to $95M, approved by Jeff Skilling. Capital plan updated accordingly. Previous budget was $85M.  Andy Fastow CFO",
+        "char_start": 153,
+        "char_end": 157,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_fdf86fc78919",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_671e4f9b1b",
+        "subject": "Re: WFA \u2013 budget overrun risk",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-27T10:00:00",
+        "excerpt": "Rebecca, Sherron,  Budget increase approved: WFA budget is now $95M. Andy \u2014 please update the capital plan accordingly.  Jeff",
+        "char_start": 63,
+        "char_end": 67,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_21a7880859e1",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_671e4f9b1b",
+        "subject": "Re: WFA \u2013 budget overrun risk",
+        "sender": "jeff.skilling@enronenergy.com",
+        "timestamp": "2001-09-27T10:00:00",
+        "excerpt": "Rebecca, Sherron,  Budget increase approved: WFA budget is now $95M. Andy \u2014 please update the capital plan accordingly.  Jeff",
+        "char_start": 63,
+        "char_end": 67,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_b12d90d21ac3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      },
+      {
+        "source_id": "msg_104a0e392e",
+        "subject": "Re: WFA \u2013 budget overrun risk",
+        "sender": "rebecca.mark@enronenergy.com",
+        "timestamp": "2001-09-26T14:00:00",
+        "excerpt": "Jeff,  Escalating: WFA needs a budget increase to $95M. Sherron Watkins has detailed the technical drivers. I support the increase.  Rebecca",
+        "char_start": 50,
+        "char_end": 54,
+        "claim_type": "BudgetChange",
+        "claim_id": "clm_b12d90d21ac3",
+        "validity": "historical",
+        "confidence": 0.9,
+        "relevance_score": 1.0,
+        "conflict_flag": false,
+        "conflict_note": ""
+      }
+    ],
+    "current_facts": [
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Complete",
+        "valid_from": "2001-10-26T10:00:00",
+        "confidence": 0.95,
+        "claim_id": "clm_61e64a08294c"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M ceiling",
+        "valid_from": "2001-10-26T10:00:00",
+        "confidence": 0.9,
+        "claim_id": "clm_770cc9483aa3"
+      }
+    ],
+    "historical_facts": [
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$93.4M",
+        "valid_from": "2001-10-26T10:00:00",
+        "valid_until": "2001-10-26T10:00:00",
+        "superseded_by": "clm_770cc9483aa3"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "valid_from": "2001-09-27T16:05:00",
+        "valid_until": "2001-09-27T16:05:00",
+        "superseded_by": "clm_f1cf40cd51de"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "valid_from": "2001-09-27T16:05:00",
+        "valid_until": "2001-10-26T10:00:00",
+        "superseded_by": "clm_175c5638b700"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "valid_from": "2001-09-27T16:00:00",
+        "valid_until": "2001-09-27T16:00:00",
+        "superseded_by": "clm_fdf86fc78919"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "valid_from": "2001-09-27T16:00:00",
+        "valid_until": "2001-09-27T16:05:00",
+        "superseded_by": "clm_6bbe057937ea"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "valid_from": "2001-09-27T10:00:00",
+        "valid_until": "2001-09-27T16:00:00",
+        "superseded_by": "clm_1197296d33f3"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "valid_from": "2001-09-26T14:00:00",
+        "valid_until": "2001-09-27T10:00:00",
+        "superseded_by": "clm_21a7880859e1"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$92M",
+        "valid_from": "2001-09-26T09:45:00",
+        "valid_until": "2001-09-26T09:45:00",
+        "superseded_by": "clm_134bedf1090a"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M budget",
+        "valid_from": "2001-09-26T09:45:00",
+        "valid_until": "2001-09-26T14:00:00",
+        "superseded_by": "clm_b12d90d21ac3"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "In Progress",
+        "valid_from": "2001-09-11T09:00:00",
+        "valid_until": "2001-10-26T10:00:00",
+        "superseded_by": "clm_61e64a08294c"
+      },
+      {
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Planning",
+        "valid_from": "2001-09-04T11:00:00",
+        "valid_until": "2001-09-11T09:00:00",
+        "superseded_by": "clm_03c3702d47e0"
+      },
+      {
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "valid_from": "2001-09-04T11:00:00",
+        "valid_until": "2001-09-26T09:45:00",
+        "superseded_by": "clm_0625b74dad25"
+      }
+    ],
+    "conflicts": [],
+    "grounding_summary": "Retrieved 10 evidence items from 5 source artifact(s). 2 current facts, 12 historical facts. 0 conflict(s) detected."
+  }
+}

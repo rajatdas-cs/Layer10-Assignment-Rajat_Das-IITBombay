@@ -1,0 +1,167 @@
+[
+  {
+    "merge_id": "merge_bee056d917",
+    "merge_type": "claim",
+    "kept_id": "clm_2ab194d258da",
+    "merged_ids": [
+      "clm_6fdc3377b2e5"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738538"
+  },
+  {
+    "merge_id": "merge_576c32525a",
+    "merge_type": "claim",
+    "kept_id": "clm_2ab194d258da",
+    "merged_ids": [
+      "clm_809a3e2ff7cd"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738543"
+  },
+  {
+    "merge_id": "merge_baa0939985",
+    "merge_type": "claim",
+    "kept_id": "clm_2ab194d258da",
+    "merged_ids": [
+      "clm_4aeb0ffb1454"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738547"
+  },
+  {
+    "merge_id": "merge_fc59cd5df7",
+    "merge_type": "claim",
+    "kept_id": "clm_3affb10fe6e8",
+    "merged_ids": [
+      "clm_a306765f577f"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738552"
+  },
+  {
+    "merge_id": "merge_3476a70b16",
+    "merge_type": "claim",
+    "kept_id": "clm_b3d130ddd9be",
+    "merged_ids": [
+      "clm_2b51a8672c61"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738564"
+  },
+  {
+    "merge_id": "merge_6993b627ef",
+    "merge_type": "claim",
+    "kept_id": "clm_7d00013fce0c",
+    "merged_ids": [
+      "clm_6955a48fd2d9"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738569"
+  },
+  {
+    "merge_id": "merge_58968a97f1",
+    "merge_type": "claim",
+    "kept_id": "clm_7d00013fce0c",
+    "merged_ids": [
+      "clm_1e0fb44454d3"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738572"
+  },
+  {
+    "merge_id": "merge_1457ad90c2",
+    "merge_type": "claim",
+    "kept_id": "clm_4d80ea8ad735",
+    "merged_ids": [
+      "clm_90d67cb5a41b"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738578"
+  },
+  {
+    "merge_id": "merge_58cf99f4c4",
+    "merge_type": "claim",
+    "kept_id": "clm_67854943b091",
+    "merged_ids": [
+      "clm_30ae6f9aaf87"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738586"
+  },
+  {
+    "merge_id": "merge_83ad69fb84",
+    "merge_type": "claim",
+    "kept_id": "clm_67854943b091",
+    "merged_ids": [
+      "clm_1c932f6c44db"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738589"
+  },
+  {
+    "merge_id": "merge_3211fca2bb",
+    "merge_type": "claim",
+    "kept_id": "clm_67854943b091",
+    "merged_ids": [
+      "clm_64ecf2cd0a92"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738592"
+  },
+  {
+    "merge_id": "merge_a5da8e1293",
+    "merge_type": "claim",
+    "kept_id": "clm_11ef226173d9",
+    "merged_ids": [
+      "clm_3f26becd56bb"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738597"
+  },
+  {
+    "merge_id": "merge_3df97df5fa",
+    "merge_type": "claim",
+    "kept_id": "clm_11ef226173d9",
+    "merged_ids": [
+      "clm_dea9ba2d36db"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738599"
+  },
+  {
+    "merge_id": "merge_ea8bc3f06a",
+    "merge_type": "claim",
+    "kept_id": "clm_ef29f07f585c",
+    "merged_ids": [
+      "clm_29ac206786c3"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738606"
+  },
+  {
+    "merge_id": "merge_d91ff7d9ff",
+    "merge_type": "claim",
+    "kept_id": "clm_19356d0d72f1",
+    "merged_ids": [
+      "clm_e0775f402525"
+    ],
+    "reason": "same_fact_restated",
+    "similarity": 1.0,
+    "timestamp": "2026-03-08T11:34:40.738610"
+  }
+]

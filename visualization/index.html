@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layer10 Memory Graph</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --surface2: #22263a;
+    --border: #2d3250;
+    --accent: #5b6af5;
+    --accent2: #7c3aed;
+    --text: #e2e8f0;
+    --text-dim: #8892a4;
+    --current: #22d3a0;
+    --historical: #f59e0b;
+    --conflict: #ef4444;
+    --person: #5b6af5;
+    --project: #22d3a0;
+    --org: #a78bfa;
+    --budget: #f59e0b;
+    --artifact: #64748b;
+    --claim: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+
+  /* ── Top Bar ── */
+  .topbar { display: flex; align-items: center; gap: 16px; padding: 10px 20px; background: var(--surface); border-bottom: 1px solid var(--border); flex-shrink: 0; z-index: 100; }
+  .topbar .logo { font-size: 16px; font-weight: 700; letter-spacing: -0.5px; color: var(--text); }
+  .topbar .logo span { color: var(--accent); }
+  .topbar .subtitle { font-size: 12px; color: var(--text-dim); border-left: 1px solid var(--border); padding-left: 16px; }
+  .topbar .stats { margin-left: auto; display: flex; gap: 16px; }
+  .stat { text-align: center; }
+  .stat .val { font-size: 18px; font-weight: 700; color: var(--accent); }
+  .stat .lbl { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ── Main Layout ── */
+  .main { display: flex; flex: 1; overflow: hidden; }
+
+  /* ── Left Sidebar ── */
+  .sidebar { width: 280px; background: var(--surface); border-right: 1px solid var(--border); display: flex; flex-direction: column; flex-shrink: 0; overflow: hidden; }
+  .sidebar-section { padding: 14px 16px; border-bottom: 1px solid var(--border); }
+  .sidebar-section h3 { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-dim); margin-bottom: 10px; }
+
+  /* Filters */
+  .filter-group { display: flex; flex-direction: column; gap: 6px; }
+  .filter-item { display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 4px 6px; border-radius: 6px; transition: background 0.15s; }
+  .filter-item:hover { background: var(--surface2); }
+  .filter-item input { width: 14px; height: 14px; accent-color: var(--accent); cursor: pointer; }
+  .filter-item label { font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .dot-person { background: var(--person); }
+  .dot-project { background: var(--project); }
+  .dot-org { background: var(--org); }
+  .dot-artifact { background: var(--artifact); }
+
+  .badge { font-size: 10px; padding: 1px 6px; border-radius: 10px; margin-left: auto; font-weight: 600; }
+  .badge-current { background: rgba(34,211,160,0.2); color: var(--current); }
+  .badge-historical { background: rgba(245,158,11,0.2); color: var(--historical); }
+  .badge-conflict { background: rgba(239,68,68,0.2); color: var(--conflict); }
+
+  /* Entity List */
+  .entity-list { flex: 1; overflow-y: auto; padding: 8px; }
+  .entity-list::-webkit-scrollbar { width: 4px; }
+  .entity-list::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .entity-item { display: flex; align-items: center; gap: 8px; padding: 8px 8px; border-radius: 6px; cursor: pointer; transition: background 0.15s; }
+  .entity-item:hover, .entity-item.selected { background: var(--surface2); }
+  .entity-item.selected { border-left: 2px solid var(--accent); }
+  .entity-label { font-size: 12px; font-weight: 500; }
+  .entity-type-badge { font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* Claim filter */
+  .claim-validity-filter { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+  .validity-btn { font-size: 10px; padding: 3px 8px; border-radius: 12px; border: 1px solid var(--border); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.15s; }
+  .validity-btn.active-current { background: rgba(34,211,160,0.2); color: var(--current); border-color: var(--current); }
+  .validity-btn.active-historical { background: rgba(245,158,11,0.2); color: var(--historical); border-color: var(--historical); }
+  .validity-btn.active-all { background: rgba(91,106,245,0.2); color: var(--accent); border-color: var(--accent); }
+
+  /* ── Graph Canvas ── */
+  .graph-area { flex: 1; position: relative; overflow: hidden; }
+  #graph-svg { width: 100%; height: 100%; }
+
+  /* Node styles */
+  .node-entity circle { stroke-width: 2; }
+  .node-artifact rect { fill: var(--surface2); stroke: var(--artifact); stroke-width: 1.5; rx: 4; }
+  .node-claim circle { fill: var(--surface2); stroke-width: 1.5; }
+
+  .node text { font-size: 10px; fill: var(--text); pointer-events: none; }
+  .node:hover circle, .node:hover rect { filter: brightness(1.3); cursor: pointer; }
+
+  .link { fill: none; stroke-opacity: 0.4; stroke-width: 1.5; }
+  .link.SUBJECT_OF { stroke: var(--accent); }
+  .link.OBJECT_OF { stroke: var(--current); }
+  .link.SUPPORTED_BY { stroke: var(--artifact); stroke-dasharray: 4 3; }
+  .link.SUPERSEDED_BY { stroke: var(--historical); stroke-dasharray: 2 2; }
+  .link.CO_OCCURS_IN { stroke: var(--text-dim); stroke-opacity: 0.15; }
+
+  .node.faded { opacity: 0.15; }
+  .link.faded { opacity: 0.05; }
+
+  /* Graph toolbar */
+  .graph-toolbar { position: absolute; top: 12px; right: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .graph-btn { width: 32px; height: 32px; border-radius: 6px; background: var(--surface); border: 1px solid var(--border); color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 14px; transition: background 0.15s; }
+  .graph-btn:hover { background: var(--surface2); }
+
+  .graph-legend { position: absolute; bottom: 12px; left: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 10px; }
+  .legend-title { color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; color: var(--text-dim); }
+  .legend-line { width: 20px; height: 2px; }
+
+  /* ── Right Panel ── */
+  .detail-panel { width: 340px; background: var(--surface); border-left: 1px solid var(--border); display: flex; flex-direction: column; overflow: hidden; flex-shrink: 0; }
+  .detail-panel.hidden { width: 0; border: none; }
+  .panel-header { padding: 14px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+  .panel-header h2 { font-size: 14px; font-weight: 600; flex: 1; }
+  .close-btn { width: 24px; height: 24px; border-radius: 4px; background: transparent; border: none; color: var(--text-dim); cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+  .close-btn:hover { background: var(--surface2); color: var(--text); }
+  .panel-body { flex: 1; overflow-y: auto; padding: 14px 16px; }
+  .panel-body::-webkit-scrollbar { width: 4px; }
+  .panel-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+  /* Claim cards */
+  .claim-section-header { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-dim); margin: 14px 0 8px; }
+  .claim-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-bottom: 8px; cursor: pointer; transition: border-color 0.15s; }
+  .claim-card:hover { border-color: var(--accent); }
+  .claim-card.historical { opacity: 0.65; border-style: dashed; }
+  .claim-header { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .claim-type-tag { font-size: 9px; padding: 2px 6px; border-radius: 4px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; background: rgba(91,106,245,0.2); color: var(--accent); }
+  .claim-value { font-size: 13px; font-weight: 600; color: var(--text); }
+  .claim-meta { font-size: 10px; color: var(--text-dim); margin-top: 4px; }
+
+  /* Evidence cards */
+  .evidence-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-bottom: 8px; }
+  .evidence-header { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px; }
+  .evidence-icon { font-size: 14px; }
+  .evidence-meta { flex: 1; }
+  .evidence-subject { font-size: 12px; font-weight: 500; }
+  .evidence-sender { font-size: 10px; color: var(--text-dim); }
+  .evidence-ts { font-size: 10px; color: var(--text-dim); }
+  .evidence-excerpt { font-size: 11px; color: var(--text-dim); background: rgba(0,0,0,0.3); border-left: 2px solid var(--accent); padding: 6px 8px; border-radius: 0 4px 4px 0; line-height: 1.5; font-family: monospace; margin-top: 6px; }
+  .evidence-excerpt mark { background: rgba(91,106,245,0.35); color: var(--text); border-radius: 2px; }
+
+  /* Alias section */
+  .alias-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .alias-chip { font-size: 10px; padding: 2px 7px; background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; color: var(--text-dim); }
+
+  /* Merge section */
+  .merge-item { font-size: 11px; padding: 6px 8px; background: var(--surface2); border-radius: 6px; margin-bottom: 4px; color: var(--text-dim); border-left: 2px solid var(--historical); }
+
+  /* Search */
+  .search-box { padding: 10px 12px; background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; color: var(--text); font-size: 12px; width: 100%; outline: none; }
+  .search-box:focus { border-color: var(--accent); }
+  .search-box::placeholder { color: var(--text-dim); }
+
+  /* Timeline bar */
+  .timeline-bar { height: 36px; background: var(--surface); border-top: 1px solid var(--border); padding: 0 20px; display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+  .timeline-label { font-size: 10px; color: var(--text-dim); white-space: nowrap; }
+  .timeline-slider { flex: 1; accent-color: var(--accent); cursor: pointer; }
+
+  /* Loading overlay */
+  #loading { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 9999; gap: 16px; }
+  .spinner { width: 40px; height: 40px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #loading p { color: var(--text-dim); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<div id="loading">
+  <div class="spinner"></div>
+  <p>Loading memory graph…</p>
+</div>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="logo">Layer<span>10</span> Memory Graph</div>
+  <div class="subtitle">Enron Energy Corpus · 2001</div>
+  <div class="stats">
+    <div class="stat"><div class="val" id="stat-entities">–</div><div class="lbl">Entities</div></div>
+    <div class="stat"><div class="val" id="stat-claims">–</div><div class="lbl">Claims</div></div>
+    <div class="stat"><div class="val" id="stat-historical">–</div><div class="lbl">Historical</div></div>
+    <div class="stat"><div class="val" id="stat-artifacts">–</div><div class="lbl">Sources</div></div>
+  </div>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+  <!-- Left Sidebar -->
+  <div class="sidebar">
+    <div class="sidebar-section">
+      <input type="text" class="search-box" id="entity-search" placeholder="Search entities…">
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Node Types</h3>
+      <div class="filter-group">
+        <div class="filter-item"><input type="checkbox" id="f-person" checked><label for="f-person"><span class="dot dot-person"></span>Person</label></div>
+        <div class="filter-item"><input type="checkbox" id="f-project" checked><label for="f-project"><span class="dot dot-project"></span>Project</label></div>
+        <div class="filter-item"><input type="checkbox" id="f-org" checked><label for="f-org"><span class="dot dot-org"></span>Organization</label></div>
+        <div class="filter-item"><input type="checkbox" id="f-artifact" checked><label for="f-artifact"><span class="dot dot-artifact"></span>Artifacts</label></div>
+        <div class="filter-item"><input type="checkbox" id="f-claims" checked><label for="f-claims"><span class="dot" style="background:var(--claim)"></span>Claims</label></div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Claim Validity</h3>
+      <div class="claim-validity-filter">
+        <button class="validity-btn active-all" data-v="all">All</button>
+        <button class="validity-btn" data-v="current">Current</button>
+        <button class="validity-btn" data-v="historical">Historical</button>
+      </div>
+    </div>
+
+    <div class="sidebar-section" style="flex:1; overflow:hidden; display:flex; flex-direction:column;">
+      <h3>Entities</h3>
+      <div class="entity-list" id="entity-list"></div>
+    </div>
+  </div>
+
+  <!-- Graph Canvas -->
+  <div class="graph-area" id="graph-area">
+    <svg id="graph-svg"></svg>
+    <div class="graph-toolbar">
+      <button class="graph-btn" id="btn-zoom-in" title="Zoom in">+</button>
+      <button class="graph-btn" id="btn-zoom-out" title="Zoom out">−</button>
+      <button class="graph-btn" id="btn-reset" title="Reset view">⌂</button>
+    </div>
+    <div class="graph-legend">
+      <div class="legend-title">Edge Types</div>
+      <div class="legend-item"><div class="legend-line" style="background:var(--accent)"></div>Subject of claim</div>
+      <div class="legend-item"><div class="legend-line" style="background:var(--current)"></div>Object of claim</div>
+      <div class="legend-item"><div class="legend-line" style="background:var(--artifact);opacity:0.6;border-top:2px dashed var(--artifact)"></div>Supported by</div>
+      <div class="legend-item"><div class="legend-line" style="background:var(--historical);border-top:2px dashed var(--historical)"></div>Superseded by</div>
+    </div>
+  </div>
+
+  <!-- Right Detail Panel -->
+  <div class="detail-panel hidden" id="detail-panel">
+    <div class="panel-header">
+      <h2 id="panel-title">Entity Details</h2>
+      <button class="close-btn" id="panel-close">✕</button>
+    </div>
+    <div class="panel-body" id="panel-body"></div>
+  </div>
+</div>
+
+<!-- Timeline -->
+<div class="timeline-bar">
+  <span class="timeline-label">Sep 1</span>
+  <input type="range" class="timeline-slider" id="timeline" min="0" max="100" value="100">
+  <span class="timeline-label">Nov 2</span>
+  <span class="timeline-label" id="timeline-date" style="margin-left:8px;color:var(--text);font-weight:600;min-width:100px">All time</span>
+</div>
+
+<script>
+// ── Data loader ─────────────────────────────────────────────────
+// In production: fetch('/api/graph'). Here we load the embedded JSON.
+// The graph JSON is inlined below by pipeline.py
+
+const GRAPH_DATA_PLACEHOLDER = null; // Will be replaced with actual data
+
+async function loadGraphData() {
+  // Try to load from file first
+  try {
+    const resp = await fetch('../outputs/memory_graph.json');
+    if (resp.ok) return await resp.json();
+  } catch(e) {}
+  // Fallback: embedded data
+  if (window.GRAPH_DATA) return window.GRAPH_DATA;
+  return null;
+}
+
+// ── Color scheme ────────────────────────────────────────────────
+const NODE_COLORS = {
+  Person: '#5b6af5',
+  Project: '#22d3a0',
+  Organization: '#a78bfa',
+  Budget: '#f59e0b',
+  Team: '#38bdf8',
+  Entity: '#94a3b8',
+  Artifact: '#475569',
+  Claim: '#64748b',
+};
+
+const getNodeColor = (n) => {
+  if (n.node_type === 'Entity') return NODE_COLORS[n.entity_type] || NODE_COLORS.Entity;
+  if (n.node_type === 'Artifact') return NODE_COLORS.Artifact;
+  if (n.node_type === 'Claim') {
+    if (n.validity === 'historical') return '#f59e0b';
+    if (n.validity === 'current') return '#22d3a0';
+    return NODE_COLORS.Claim;
+  }
+  return '#64748b';
+};
+
+const getNodeRadius = (n) => {
+  if (n.node_type === 'Entity') {
+    if (n.entity_type === 'Person') return 18;
+    if (n.entity_type === 'Project') return 22;
+    if (n.entity_type === 'Organization') return 14;
+    return 14;
+  }
+  if (n.node_type === 'Artifact') return 10;
+  if (n.node_type === 'Claim') return 8;
+  return 10;
+};
+
+// ── Main Visualization ───────────────────────────────────────────
+let graphData, simulation, svg, g, zoom;
+let selectedNode = null;
+let validityFilter = 'all';
+let typeFilters = { person: true, project: true, org: true, artifact: true, claims: true };
+
+async function init() {
+  graphData = await loadGraphData();
+  if (!graphData) {
+    document.getElementById('loading').innerHTML = 
+      '<p style="color:#ef4444">Error: Could not load memory_graph.json.<br>Run pipeline.py first, then open from the outputs/ directory.</p>';
+    return;
+  }
+
+  // Update stats
+  document.getElementById('stat-entities').textContent = graphData.meta.entity_count;
+  document.getElementById('stat-claims').textContent = graphData.meta.claim_count;
+  document.getElementById('stat-artifacts').textContent = graphData.meta.artifact_count;
+  const hist = Object.values(graphData.claims).filter(c => c.validity === 'historical').length;
+  document.getElementById('stat-historical').textContent = hist;
+
+  buildEntityList();
+  buildGraph();
+  document.getElementById('loading').style.display = 'none';
+  setupControls();
+}
+
+function buildEntityList() {
+  const list = document.getElementById('entity-list');
+  const entities = Object.values(graphData.entities).sort((a,b) => {
+    // Sort: Project first, then Person, then others
+    const order = {Project:0, Person:1, Organization:2};
+    return (order[a.entity_type]??9) - (order[b.entity_type]??9);
+  });
+
+  list.innerHTML = '';
+  entities.forEach(ent => {
+    const div = document.createElement('div');
+    div.className = 'entity-item';
+    div.dataset.id = ent.canonical_id;
+    div.innerHTML = `
+      <span class="dot" style="background:${NODE_COLORS[ent.entity_type]||'#94a3b8'}"></span>
+      <div>
+        <div class="entity-label">${ent.canonical_name}</div>
+        <div class="entity-type-badge">${ent.entity_type}</div>
+      </div>
+    `;
+    div.addEventListener('click', () => selectNodeById(`entity/${ent.canonical_id}`));
+    list.appendChild(div);
+  });
+}
+
+function buildGraph() {
+  const width = document.getElementById('graph-area').clientWidth;
+  const height = document.getElementById('graph-area').clientHeight;
+
+  svg = d3.select('#graph-svg');
+  svg.selectAll('*').remove();
+
+  zoom = d3.zoom().scaleExtent([0.1, 4]).on('zoom', e => g.attr('transform', e.transform));
+  svg.call(zoom);
+
+  // Arrow markers
+  const defs = svg.append('defs');
+  ['SUBJECT_OF','OBJECT_OF','SUPPORTED_BY','SUPERSEDED_BY'].forEach(rel => {
+    defs.append('marker')
+      .attr('id', `arrow-${rel}`)
+      .attr('viewBox','0 -4 8 8').attr('refX',8).attr('refY',0)
+      .attr('markerWidth',6).attr('markerHeight',6).attr('orient','auto')
+      .append('path').attr('d','M0,-4L8,0L0,4')
+      .attr('fill', rel==='SUBJECT_OF'?'#5b6af5':rel==='OBJECT_OF'?'#22d3a0':rel==='SUPERSEDED_BY'?'#f59e0b':'#475569')
+      .attr('opacity', 0.6);
+  });
+
+  g = svg.append('g');
+
+  // Prepare nodes and links
+  const visNodes = getVisibleNodes();
+  const visLinks = getVisibleLinks(visNodes);
+
+  // Force simulation
+  simulation = d3.forceSimulation(visNodes)
+    .force('link', d3.forceLink(visLinks).id(d => d.id).distance(d => {
+      if (d.relation === 'SUPPORTED_BY') return 90;
+      if (d.relation === 'CO_OCCURS_IN') return 130;
+      return 80;
+    }).strength(0.4))
+    .force('charge', d3.forceManyBody().strength(d => {
+      if (d.node_type === 'Entity') return -300;
+      if (d.node_type === 'Artifact') return -120;
+      return -60;
+    }))
+    .force('center', d3.forceCenter(width/2, height/2))
+    .force('collision', d3.forceCollide().radius(d => getNodeRadius(d) + 8));
+
+  // Render links
+  const linkSel = g.append('g').selectAll('.link')
+    .data(visLinks).enter().append('line')
+    .attr('class', d => `link ${d.relation}`)
+    .attr('marker-end', d => ['SUBJECT_OF','OBJECT_OF','SUPERSEDED_BY'].includes(d.relation) ? `url(#arrow-${d.relation})` : null);
+
+  // Render nodes
+  const nodeSel = g.append('g').selectAll('.node')
+    .data(visNodes).enter().append('g')
+    .attr('class', d => `node node-${d.node_type.toLowerCase()}`)
+    .call(d3.drag()
+      .on('start', (e,d) => { if(!e.active) simulation.alphaTarget(0.3).restart(); d.fx=d.x; d.fy=d.y; })
+      .on('drag',  (e,d) => { d.fx=e.x; d.fy=e.y; })
+      .on('end',   (e,d) => { if(!e.active) simulation.alphaTarget(0); d.fx=null; d.fy=null; }))
+    .on('click', (e, d) => { e.stopPropagation(); selectNodeById(d.id); });
+
+  // Draw shapes
+  nodeSel.each(function(d) {
+    const el = d3.select(this);
+    const r = getNodeRadius(d);
+    const color = getNodeColor(d);
+
+    if (d.node_type === 'Artifact') {
+      el.append('rect')
+        .attr('x', -r).attr('y', -r/1.5)
+        .attr('width', r*2).attr('height', r*1.3)
+        .attr('rx', 3)
+        .attr('fill', '#1e2235')
+        .attr('stroke', color).attr('stroke-width', 1.5);
+    } else if (d.node_type === 'Claim') {
+      el.append('circle').attr('r', r)
+        .attr('fill', '#1e2235').attr('stroke', color).attr('stroke-width', 1.5)
+        .attr('stroke-dasharray', d.validity==='historical' ? '4 2' : null);
+    } else {
+      // Entity
+      el.append('circle').attr('r', r)
+        .attr('fill', color).attr('fill-opacity', 0.15)
+        .attr('stroke', color).attr('stroke-width', 2);
+    }
+
+    // Label
+    if (d.node_type === 'Entity') {
+      const name = d.label || '';
+      const words = name.split(' ');
+      const lastName = words[words.length-1];
+      el.append('text')
+        .attr('text-anchor','middle').attr('dy', r + 12)
+        .attr('font-size', '10px').attr('fill','#e2e8f0')
+        .text(d.entity_type === 'Person' ? lastName : name.slice(0,18));
+    } else if (d.node_type === 'Claim') {
+      el.append('text')
+        .attr('text-anchor','middle').attr('dy', '0.35em')
+        .attr('font-size', '7px').attr('fill','#94a3b8')
+        .text(d.claim_type ? d.claim_type.slice(0,8) : '');
+    }
+  });
+
+  svg.on('click', () => clearSelection());
+
+  simulation.on('tick', () => {
+    linkSel
+      .attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+      .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+    nodeSel.attr('transform', d => `translate(${d.x},${d.y})`);
+  });
+
+  window._nodeSel = nodeSel;
+  window._linkSel = linkSel;
+  window._visNodes = visNodes;
+}
+
+function getVisibleNodes() {
+  return graphData.nodes.filter(n => {
+    if (n.node_type === 'Entity') {
+      const et = n.entity_type || '';
+      if (et === 'Person' && !typeFilters.person) return false;
+      if (et === 'Project' && !typeFilters.project) return false;
+      if ((et === 'Organization' || et === 'Team') && !typeFilters.org) return false;
+    }
+    if (n.node_type === 'Artifact' && !typeFilters.artifact) return false;
+    if (n.node_type === 'Claim') {
+      if (!typeFilters.claims) return false;
+      if (validityFilter === 'current' && n.validity !== 'current') return false;
+      if (validityFilter === 'historical' && n.validity !== 'historical') return false;
+    }
+    return true;
+  });
+}
+
+function getVisibleLinks(visNodes) {
+  const nodeIds = new Set(visNodes.map(n => n.id));
+  return graphData.edges.filter(e => nodeIds.has(e.source) && nodeIds.has(e.target));
+}
+
+function selectNodeById(nodeId) {
+  selectedNode = nodeId;
+
+  // Highlight
+  d3.selectAll('.node').classed('faded', d => {
+    if (!nodeId) return false;
+    const neighbors = getNeighbors(nodeId);
+    return d.id !== nodeId && !neighbors.has(d.id);
+  });
+  d3.selectAll('.link').classed('faded', d => {
+    if (!nodeId) return false;
+    return d.source.id !== nodeId && d.target.id !== nodeId;
+  });
+
+  // Highlight entity list item
+  document.querySelectorAll('.entity-item').forEach(el => {
+    el.classList.toggle('selected', `entity/${el.dataset.id}` === nodeId);
+  });
+
+  // Show panel
+  const node = graphData.nodes.find(n => n.id === nodeId);
+  if (node) showNodeDetail(node);
+}
+
+function clearSelection() {
+  selectedNode = null;
+  d3.selectAll('.node').classed('faded', false);
+  d3.selectAll('.link').classed('faded', false);
+  document.querySelectorAll('.entity-item').forEach(el => el.classList.remove('selected'));
+}
+
+function getNeighbors(nodeId) {
+  const neighbors = new Set();
+  graphData.edges.forEach(e => {
+    const src = typeof e.source === 'object' ? e.source.id : e.source;
+    const tgt = typeof e.target === 'object' ? e.target.id : e.target;
+    if (src === nodeId) neighbors.add(tgt);
+    if (tgt === nodeId) neighbors.add(src);
+  });
+  return neighbors;
+}
+
+function showNodeDetail(node) {
+  const panel = document.getElementById('detail-panel');
+  const title = document.getElementById('panel-title');
+  const body = document.getElementById('panel-body');
+
+  panel.classList.remove('hidden');
+  title.textContent = node.label || node.id;
+
+  let html = '';
+
+  if (node.node_type === 'Entity') {
+    const ent = graphData.entities[node.id.replace('entity/', '')];
+    if (ent) {
+      html += `<div style="margin-bottom:12px">
+        <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">TYPE</div>
+        <span class="claim-type-tag" style="font-size:11px">${ent.entity_type}</span>
+      </div>`;
+
+      if (ent.aliases && ent.aliases.length) {
+        html += `<div style="margin-bottom:12px">
+          <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">ALIASES / EMAIL ADDRESSES</div>
+          <div class="alias-chips">${ent.aliases.map(a => `<span class="alias-chip">${a}</span>`).join('')}</div>
+        </div>`;
+      }
+
+      if (ent.first_seen) {
+        html += `<div style="margin-bottom:12px;font-size:11px;color:var(--text-dim)">
+          Active: ${ent.first_seen?.slice(0,10)} → ${ent.last_seen?.slice(0,10)||'?'}
+        </div>`;
+      }
+
+      if (ent.merged_from && ent.merged_from.length) {
+        html += `<div style="margin-bottom:12px">
+          <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">MERGED FROM (reversible)</div>
+          ${ent.merged_from.map(id => `<div class="merge-item">← ${id}</div>`).join('')}
+        </div>`;
+      }
+
+      // Claims for this entity
+      const entityId = ent.canonical_id;
+      const entityClaims = Object.values(graphData.claims).filter(c => c.subject_id === entityId);
+      const current = entityClaims.filter(c => c.validity === 'current');
+      const historical = entityClaims.filter(c => c.validity === 'historical');
+
+      if (current.length) {
+        html += `<div class="claim-section-header">CURRENT FACTS (${current.length})</div>`;
+        current.forEach(c => {
+          html += renderClaimCard(c, false);
+        });
+      }
+
+      if (historical.length) {
+        html += `<div class="claim-section-header">HISTORICAL (${historical.length})</div>`;
+        historical.forEach(c => {
+          html += renderClaimCard(c, true);
+        });
+      }
+    }
+  }
+
+  else if (node.node_type === 'Claim') {
+    const cid = node.id.replace('claim/', '');
+    const claim = graphData.claims[cid];
+    if (claim) {
+      html += renderClaimDetail(claim);
+    }
+  }
+
+  else if (node.node_type === 'Artifact') {
+    const aid = node.id.replace('artifact/', '');
+    const art = graphData.artifacts[aid];
+    if (art) {
+      html += renderArtifactDetail(art);
+    }
+  }
+
+  body.innerHTML = html;
+
+  // Add click handlers for evidence expansion
+  body.querySelectorAll('.claim-card[data-cid]').forEach(el => {
+    el.addEventListener('click', () => {
+      const cid = el.dataset.cid;
+      selectNodeById(`claim/${cid}`);
+    });
+  });
+}
+
+function renderClaimCard(c, isHistorical) {
+  const val = c.object_id?.slice(0,60) || '?';
+  const ts = c.valid_from?.slice(0,10) || '';
+  const until = c.valid_until?.slice(0,10) || '';
+  return `<div class="claim-card ${isHistorical?'historical':''}" data-cid="${c.claim_id}">
+    <div class="claim-header">
+      <span class="claim-type-tag">${c.claim_type}</span>
+      ${isHistorical ? '<span class="badge badge-historical">historical</span>' : '<span class="badge badge-current">current</span>'}
+    </div>
+    <div class="claim-value">${val}</div>
+    <div class="claim-meta">
+      ${ts}${until ? ` → ${until}` : ''} · conf ${(c.confidence||1).toFixed(2)}
+      ${c.superseded_by ? `<br>→ superseded` : ''}
+    </div>
+  </div>`;
+}
+
+function renderClaimDetail(c) {
+  let html = `<div style="margin-bottom:12px">
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">CLAIM TYPE</div>
+    <span class="claim-type-tag" style="font-size:12px">${c.claim_type}</span>
+    <span class="badge ${c.validity==='current'?'badge-current':'badge-historical'}" style="margin-left:6px">${c.validity}</span>
+  </div>
+  <div style="margin-bottom:12px">
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">VALUE</div>
+    <div style="font-size:14px;font-weight:600">${c.object_id}</div>
+  </div>`;
+
+  if (c.valid_from) {
+    html += `<div style="margin-bottom:12px;font-size:11px;color:var(--text-dim)">
+      Valid: ${c.valid_from?.slice(0,10)} ${c.valid_until ? '→ '+c.valid_until?.slice(0,10) : '→ present'}
+    </div>`;
+  }
+
+  html += `<div class="claim-section-header">EVIDENCE (grounded)</div>`;
+
+  // Find evidence from edges
+  const evidenceEdges = graphData.edges.filter(e => {
+    const src = typeof e.source==='object'?e.source.id:e.source;
+    return src === `claim/${c.claim_id}` && e.relation === 'SUPPORTED_BY';
+  });
+
+  evidenceEdges.forEach(edge => {
+    const artId = (typeof edge.target==='object'?edge.target.id:edge.target).replace('artifact/','');
+    const art = graphData.artifacts[artId];
+    if (!art) return;
+    html += `<div class="evidence-card">
+      <div class="evidence-header">
+        <span class="evidence-icon">✉</span>
+        <div class="evidence-meta">
+          <div class="evidence-subject">${art.subject?.slice(0,50)||'(no subject)'}</div>
+          <div class="evidence-sender">From: ${art.sender}</div>
+          <div class="evidence-ts">${art.timestamp?.slice(0,10)||''}</div>
+        </div>
+      </div>
+      ${edge.excerpt ? `<div class="evidence-excerpt">${escapeHtml(edge.excerpt)}</div>` : ''}
+    </div>`;
+  });
+
+  return html;
+}
+
+function renderArtifactDetail(art) {
+  return `<div style="margin-bottom:12px">
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">FROM</div>
+    <div style="font-size:12px">${art.sender}</div>
+  </div>
+  <div style="margin-bottom:12px">
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">DATE</div>
+    <div style="font-size:12px">${art.timestamp?.slice(0,16)||''}</div>
+  </div>
+  <div style="margin-bottom:12px">
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:4px">THREAD</div>
+    <div style="font-size:11px;color:var(--text-dim)">${art.thread_id||'—'}</div>
+  </div>
+  <div>
+    <div style="font-size:11px;color:var(--text-dim);margin-bottom:6px">BODY EXCERPT</div>
+    <div style="font-size:11px;line-height:1.6;color:var(--text);background:rgba(0,0,0,0.3);padding:10px;border-radius:6px;font-family:monospace;white-space:pre-wrap">${escapeHtml((art.body||'').slice(0,400))}</div>
+  </div>`;
+}
+
+function escapeHtml(str) {
+  return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function setupControls() {
+  // Zoom buttons
+  document.getElementById('btn-zoom-in').addEventListener('click', () => {
+    svg.transition().call(zoom.scaleBy, 1.4);
+  });
+  document.getElementById('btn-zoom-out').addEventListener('click', () => {
+    svg.transition().call(zoom.scaleBy, 0.7);
+  });
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    svg.transition().call(zoom.transform, d3.zoomIdentity);
+  });
+
+  // Panel close
+  document.getElementById('panel-close').addEventListener('click', () => {
+    document.getElementById('detail-panel').classList.add('hidden');
+    clearSelection();
+  });
+
+  // Entity search
+  document.getElementById('entity-search').addEventListener('input', e => {
+    const q = e.target.value.toLowerCase();
+    document.querySelectorAll('.entity-item').forEach(el => {
+      el.style.display = el.textContent.toLowerCase().includes(q) ? '' : 'none';
+    });
+  });
+
+  // Type filters
+  ['person','project','org','artifact','claims'].forEach(k => {
+    document.getElementById(`f-${k}`).addEventListener('change', e => {
+      typeFilters[k] = e.target.checked;
+      buildGraph();
+    });
+  });
+
+  // Validity filter
+  document.querySelectorAll('.validity-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.validity-btn').forEach(b => {
+        b.className = 'validity-btn';
+      });
+      const v = btn.dataset.v;
+      validityFilter = v;
+      btn.classList.add(`active-${v}`);
+      buildGraph();
+    });
+  });
+
+  // Timeline
+  const baseDate = new Date('2001-09-01');
+  const endDate = new Date('2001-11-02');
+  const totalMs = endDate - baseDate;
+
+  document.getElementById('timeline').addEventListener('input', e => {
+    const pct = e.target.value / 100;
+    if (pct >= 1) {
+      document.getElementById('timeline-date').textContent = 'All time';
+    } else {
+      const cutoff = new Date(baseDate.getTime() + totalMs * pct);
+      document.getElementById('timeline-date').textContent = cutoff.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+      // Filter artifacts and claims by time
+      const cutStr = cutoff.toISOString();
+      d3.selectAll('.node').style('opacity', d => {
+        if (d.node_type === 'Artifact') return d.timestamp <= cutStr ? 1 : 0.1;
+        if (d.node_type === 'Claim') return (d.valid_from||'') <= cutStr ? 1 : 0.1;
+        return 1;
+      });
+    }
+  });
+}
+
+init();
+</script>
+</body>
+</html>

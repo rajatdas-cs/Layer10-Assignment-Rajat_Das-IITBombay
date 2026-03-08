@@ -1,0 +1,1172 @@
+[
+  {
+    "artifact_id": "msg_2de7cbf426",
+    "subject": "California Power Deal \u2013 kickoff",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_4e7d49bc6f46",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_2de7cbf426",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_668184458ac9",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_2ab194d258da",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_94b6113b4825",
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Budget approved at $120M.  Jeff",
+        "confidence": 0.82,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_c69c8636de",
+    "subject": "Re: California Power Deal \u2013 kickoff",
+    "claims_count": 1,
+    "quality_flags": [],
+    "claims": [
+      {
+        "claim_id": "clm_7dc7ba455fe6",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_002",
+        "object_id": "msg_c69c8636de",
+        "confidence": 1.0,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_16dfe9dfca",
+    "subject": "Re: California Power Deal \u2013 kickoff",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_0566d6d0cb20",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_004",
+        "object_id": "msg_16dfe9dfca",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_3affb10fe6e8",
+        "claim_type": "WorksOn",
+        "subject_id": "person_004",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_e23307502d",
+    "subject": "Wind Farm Alpha \u2013 project charter",
+    "claims_count": 6,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_b000caf1e35b",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_006",
+        "object_id": "msg_e23307502d",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_ace8b43e58eb",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Planning",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_4658cde19c45",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_de28c89d3cf4",
+        "claim_type": "Owns",
+        "subject_id": "person_006",
+        "object_id": "proj_wfa",
+        "confidence": 0.92,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_0d2c7344c315",
+        "claim_type": "Owns",
+        "subject_id": "person_009",
+        "object_id": "proj_wfa",
+        "confidence": 0.92,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_b3d130ddd9be",
+        "claim_type": "WorksOn",
+        "subject_id": "person_006",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_fbad60e4bc",
+    "subject": "Re: Wind Farm Alpha \u2013 project charter",
+    "claims_count": 2,
+    "quality_flags": [],
+    "claims": [
+      {
+        "claim_id": "clm_297d464014e9",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_fbad60e4bc",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_33cbe92e90a0",
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Charter approved. One change: move Mark Koenig to advisory role and bring in Sherron Watkins as lead engineer \u2014 she's go",
+        "confidence": 0.82,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_86f50f1c8a",
+    "subject": "CPD \u2013 budget concerns",
+    "claims_count": 5,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_5d57b089be93",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_003",
+        "object_id": "msg_86f50f1c8a",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_e94c3f909c0e",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M budget",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_03e843300da8",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$145M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_ff993e1f9de3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_7d00013fce0c",
+        "claim_type": "WorksOn",
+        "subject_id": "person_003",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_ab26fef9c4",
+    "subject": "Re: CPD \u2013 budget concerns",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_25b10f63d60e",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_ab26fef9c4",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_595f48a72df5",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_6fdc3377b2e5",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_ea9c79df29",
+    "subject": "Fwd: Re: CPD \u2013 budget concerns",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_e25fb570db1a",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_002",
+        "object_id": "msg_ea9c79df29",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_578e324c5f2e",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_0d9c96e7e908",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_4d80ea8ad735",
+        "claim_type": "WorksOn",
+        "subject_id": "person_002",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_a7f32a1598",
+    "subject": "Pipeline Expansion Project \u2013 PEX kickoff",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_ef7806326baa",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_007",
+        "object_id": "msg_a7f32a1598",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_852158c6510a",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Planning",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_7d9566cc314e",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$60M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_67854943b091",
+        "claim_type": "WorksOn",
+        "subject_id": "person_007",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_cdf85942e1",
+    "subject": "Re: Pipeline Expansion Project \u2013 PEX kickoff",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_9fe88b6cc559",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_cdf85942e1",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_688a3e53d509",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_1e0985245e",
+    "subject": "CPD budget \u2013 clarification needed",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_43f935e9a3b8",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_005",
+        "object_id": "msg_1e0985245e",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_c9896bb658bd",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_c3e4a7e956a3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_00db0f0e7ac1",
+        "claim_type": "WorksOn",
+        "subject_id": "person_005",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_c1c4767196",
+    "subject": "Re: CPD budget \u2013 clarification needed",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_50e13b91bf04",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_003",
+        "object_id": "msg_c1c4767196",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_b922979bb12a",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$150M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_16e48adad334",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_cpd",
+        "object_id": "$120M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_6955a48fd2d9",
+        "claim_type": "WorksOn",
+        "subject_id": "person_003",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_5a8bd35b4e",
+    "subject": "Wind Farm Alpha \u2013 status update wk1",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_6a46bbd41997",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_008",
+        "object_id": "msg_5a8bd35b4e",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_03c3702d47e0",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "In Progress",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_11ef226173d9",
+        "claim_type": "WorksOn",
+        "subject_id": "person_008",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_e52a62399b",
+    "subject": "New hire \u2013 Greg Whalley joins as VP Trading",
+    "claims_count": 1,
+    "quality_flags": [],
+    "claims": [
+      {
+        "claim_id": "clm_9e29012d4bd6",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_e52a62399b",
+        "confidence": 1.0,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_1302f05063",
+    "subject": "PEX \u2013 regulatory blocker",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_df6a1ece24b7",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_005",
+        "object_id": "msg_1302f05063",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_d5eb172cfce3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$8M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_9b153733e078",
+        "claim_type": "WorksOn",
+        "subject_id": "person_005",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_d74a91b1cf",
+    "subject": "Re: PEX \u2013 regulatory blocker",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_b07ae58c7ae3",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_007",
+        "object_id": "msg_d74a91b1cf",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_30ae6f9aaf87",
+        "claim_type": "WorksOn",
+        "subject_id": "person_007",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_58f0c64fc9",
+    "subject": "Q3 review \u2013 trading desk",
+    "claims_count": 1,
+    "quality_flags": [],
+    "claims": [
+      {
+        "claim_id": "clm_14a6924d6cd7",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_58f0c64fc9",
+        "confidence": 1.0,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_3cdf67bec7",
+    "subject": "Re: Q3 review \u2013 trading desk",
+    "claims_count": 1,
+    "quality_flags": [],
+    "claims": [
+      {
+        "claim_id": "clm_a92b166f92b9",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_004",
+        "object_id": "msg_3cdf67bec7",
+        "confidence": 1.0,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_5a9414045e",
+    "subject": "PEX \u2013 legal cleared, resuming",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_0e2cefabc344",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_010",
+        "object_id": "msg_5a9414045e",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_10e2b5f60c42",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$6M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_624b441b2f1a",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_0784c0185530",
+        "claim_type": "WorksOn",
+        "subject_id": "person_010",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_706ac9447b",
+    "subject": "Re: PEX \u2013 legal cleared, resuming",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_c80d1a144b61",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_007",
+        "object_id": "msg_706ac9447b",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_df4a4b6adeee",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_1c932f6c44db",
+        "claim_type": "WorksOn",
+        "subject_id": "person_007",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_36101c3e0a",
+    "subject": "CPD \u2013 California regulatory freeze",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_61b864e03026",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_004",
+        "object_id": "msg_36101c3e0a",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_e5c850f7bc90",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_cpd",
+        "object_id": "On Hold",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_a306765f577f",
+        "claim_type": "WorksOn",
+        "subject_id": "person_004",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_dd36dbc025",
+    "subject": "Re: CPD \u2013 California regulatory freeze",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_c079214482e1",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_002",
+        "object_id": "msg_dd36dbc025",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_90d67cb5a41b",
+        "claim_type": "WorksOn",
+        "subject_id": "person_002",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_6942ae70c9",
+    "subject": "WFA \u2013 budget overrun risk",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_6125212ef372",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_008",
+        "object_id": "msg_6942ae70c9",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_0625b74dad25",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$92M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_134bedf1090a",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M budget",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_3f26becd56bb",
+        "claim_type": "WorksOn",
+        "subject_id": "person_008",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_104a0e392e",
+    "subject": "Re: WFA \u2013 budget overrun risk",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_ba5a98e9b702",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_006",
+        "object_id": "msg_104a0e392e",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_b12d90d21ac3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_2b51a8672c61",
+        "claim_type": "WorksOn",
+        "subject_id": "person_006",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_671e4f9b1b",
+    "subject": "Re: WFA \u2013 budget overrun risk",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_64391314d4aa",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_671e4f9b1b",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_21a7880859e1",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_ef29f07f585c",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_6a9697a85326",
+        "claim_type": "DecidedTo",
+        "subject_id": "person_001",
+        "object_id": "Budget increase approved: WFA budget is now $95M. Andy \u2014 please update the capital plan accordingly.  Jeff",
+        "confidence": 0.82,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_94bf280622",
+    "subject": "WFA budget approved \u2013 $95M",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_82a8e8a13e36",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_003",
+        "object_id": "msg_94bf280622",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_1197296d33f3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_fdf86fc78919",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_19356d0d72f1",
+        "claim_type": "WorksOn",
+        "subject_id": "person_003",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_a1a35d0070",
+    "subject": "Capital plan update \u2013 WFA $95M authorized",
+    "claims_count": 4,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_c91f2caf580e",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_003",
+        "object_id": "msg_a1a35d0070",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_6bbe057937ea",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_f1cf40cd51de",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$85M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_e0775f402525",
+        "claim_type": "WorksOn",
+        "subject_id": "person_003",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_cd8925a308",
+    "subject": "Org change \u2013 Louise Kitchen promoted to President",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_4298f3ff0269",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_002",
+        "object_id": "msg_cd8925a308",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_68bad002246a",
+        "claim_type": "WorksOn",
+        "subject_id": "person_002",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_b80261316b52",
+        "claim_type": "DecidedTo",
+        "subject_id": "person_004",
+        "object_id": "Promoted to President, Enron Online, effective immediately",
+        "confidence": 0.93,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_cdb1eda7c1",
+    "subject": "WFA ownership transfer \u2013 Mark to Lavorato",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_5a19c212adb2",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_cdb1eda7c1",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_29ac206786c3",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_edd12e53f8",
+    "subject": "CPD \u2013 cancellation decision",
+    "claims_count": 3,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_9961e7ee3a3e",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_edd12e53f8",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_14518dd2f265",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_cpd",
+        "object_id": "Cancelled",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_809a3e2ff7cd",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_3741b8205c",
+    "subject": "CPD wind-down \u2013 ownership question",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_d3480a5670b5",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_003",
+        "object_id": "msg_3741b8205c",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_1e0fb44454d3",
+        "claim_type": "WorksOn",
+        "subject_id": "person_003",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_253701810c",
+    "subject": "Re: CPD wind-down \u2013 ownership question",
+    "claims_count": 2,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_4a346456b70c",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_001",
+        "object_id": "msg_253701810c",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_4aeb0ffb1454",
+        "claim_type": "WorksOn",
+        "subject_id": "person_001",
+        "object_id": "proj_cpd",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_6e690e676c",
+    "subject": "WFA \u2013 construction complete, moving to operations",
+    "claims_count": 5,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_37d897c59bcc",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_008",
+        "object_id": "msg_6e690e676c",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_61e64a08294c",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_wfa",
+        "object_id": "Complete",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_175c5638b700",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$93.4M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_770cc9483aa3",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_wfa",
+        "object_id": "$95M ceiling",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_dea9ba2d36db",
+        "claim_type": "WorksOn",
+        "subject_id": "person_008",
+        "object_id": "proj_wfa",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  },
+  {
+    "artifact_id": "msg_f2bd515452",
+    "subject": "PEX \u2013 completion report",
+    "claims_count": 5,
+    "quality_flags": [
+      "low_confidence:1_claims"
+    ],
+    "claims": [
+      {
+        "claim_id": "clm_85b0b73f7f02",
+        "claim_type": "ParticipatedIn",
+        "subject_id": "person_007",
+        "object_id": "msg_f2bd515452",
+        "confidence": 1.0,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_c213efe09bcb",
+        "claim_type": "StatusChange",
+        "subject_id": "proj_pex",
+        "object_id": "Complete",
+        "confidence": 0.95,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_408e26f16211",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$67.2M",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_087c6de0f668",
+        "claim_type": "BudgetChange",
+        "subject_id": "proj_pex",
+        "object_id": "$66M revised",
+        "confidence": 0.9,
+        "evidence_count": 1
+      },
+      {
+        "claim_id": "clm_64ecf2cd0a92",
+        "claim_type": "WorksOn",
+        "subject_id": "person_007",
+        "object_id": "proj_pex",
+        "confidence": 0.75,
+        "evidence_count": 1
+      }
+    ]
+  }
+]
